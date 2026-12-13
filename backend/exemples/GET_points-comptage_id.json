@@ -1,0 +1,62 @@
+{
+  "id": "P1",
+  "nom": "Carrefour Grand Socco",
+  "position": {
+    "lat": 35.787,
+    "lon": -5.813
+  },
+  "type_carrefour": "croisement",
+  "feux": true,
+  "cause_observee": "Stationnement en double file",
+  "photo_url": null,
+  "creneaux": [
+    {
+      "creneau": "matin",
+      "debit_vh": 284.0,
+      "branches": [
+        {
+          "id": 1,
+          "code": "B1",
+          "rue": "Rue fictive A",
+          "direction": "ouest",
+          "arc_id": 101,
+          "debit_vh": 189.3,
+          "vehicules": {
+            "voiture": 70,
+            "moto": 34,
+            "bus": 16,
+            "camion": 22
+          }
+        },
+        {
+          "id": 2,
+          "code": "B2",
+          "rue": "Rue fictive B",
+          "direction": "est",
+          "arc_id": 102,
+          "debit_vh": 205.3,
+          "vehicules": {
+            "voiture": 73,
+            "moto": 37,
+            "bus": 19,
+            "camion": 25
+          }
+        },
+        {
+          "id": 3,
+          "code": "B3",
+          "rue": "Rue fictive C",
+          "direction": "sud",
+          "arc_id": 106,
+          "debit_vh": 194.7,
+          "vehicules": {
+            "voiture": 71,
+            "moto": 35,
+            "bus": 17,
+            "camion": 23
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+# Secrets et environnements locaux
+.env
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Flutter / Dart (le détail est dans frontend/.gitignore)
+.dart_tool/
+build/
+
+# Éditeurs et système
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Photos envoyées par les usagers pendant les essais
+photos/

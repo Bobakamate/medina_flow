@@ -1,0 +1,6 @@
+{
+  "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwiZW1haWwiOiJnZXN0aW9ubmFpcmVAZXhhbXBsZS50ZXN0Iiwicm9sZSI6Imdlc3Rpb25uYWlyZSIsImlhdCI6MTc5NzE4ODk5MywiZXhwIjoxNzk3MTkyNTkzfQ.Z5rbL7osP0pMTJHFi5U7WfSOfmDevaChxdjrPmxA5jA",
+  "token_type": "bearer",
+  "expires_in": 3600,
+  "role": "gestionnaire"
+}

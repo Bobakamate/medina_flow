@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "nom": "Grand Socco",
+    "categorie": "place",
+    "position": {
+      "lat": 35.7862,
+      "lon": -5.8136
+    }
+  },
+  {
+    "id": 2,
+    "nom": "Petit Socco",
+    "categorie": "place",
+    "position": {
+      "lat": 35.787,
+      "lon": -5.812
+    }
+  }
+]

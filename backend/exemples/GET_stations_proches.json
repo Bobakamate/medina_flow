@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "nom": "Grand Socco (petits taxis)",
+    "type": "taxi",
+    "distance_m": 206,
+    "position": {
+      "lat": 35.786,
+      "lon": -5.814
+    },
+    "lignes": [],
+    "type_station": "petit"
+  },
+  {
+    "id": 4,
+    "nom": "Marshan",
+    "type": "taxi",
+    "distance_m": 936,
+    "position": {
+      "lat": 35.7902,
+      "lon": -5.8205
+    },
+    "lignes": [],
+    "type_station": "à préciser"
+  },
+  {
+    "id": 2,
+    "nom": "Port (grands taxis)",
+    "type": "taxi",
+    "distance_m": 1116,
+    "position": {
+      "lat": 35.7878,
+      "lon": -5.8015
+    },
+    "lignes": [],
+    "type_station": "grand"
+  }
+]

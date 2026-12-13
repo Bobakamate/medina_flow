@@ -1,0 +1,109 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.8136,
+          35.7862
+        ]
+      },
+      "properties": {
+        "id": 1,
+        "nom": "Grand Socco",
+        "lignes": [
+          "L14",
+          "L18"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.8115,
+          35.7885
+        ]
+      },
+      "properties": {
+        "id": 2,
+        "nom": "Place de la Kasbah",
+        "lignes": [
+          "L14",
+          "L21"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.801,
+          35.788
+        ]
+      },
+      "properties": {
+        "id": 3,
+        "nom": "Port",
+        "lignes": [
+          "L14",
+          "L21"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.796,
+          35.7745
+        ]
+      },
+      "properties": {
+        "id": 4,
+        "nom": "Gare Tanger-Ville",
+        "lignes": [
+          "L14",
+          "L18"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.821,
+          35.7905
+        ]
+      },
+      "properties": {
+        "id": 5,
+        "nom": "Marshan",
+        "lignes": [
+          "L14"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.8,
+          35.795
+        ]
+      },
+      "properties": {
+        "id": 6,
+        "nom": "Arrêt provisoire",
+        "lignes": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.814,
+          35.786
+        ]
+      },
+      "properties": {
+        "id": 1,
+        "nom": "Grand Socco (petits taxis)",
+        "type": "petit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.8015,
+          35.7878
+        ]
+      },
+      "properties": {
+        "id": 2,
+        "nom": "Port (grands taxis)",
+        "type": "grand"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.7965,
+          35.7748
+        ]
+      },
+      "properties": {
+        "id": 3,
+        "nom": "Gare (grands taxis)",
+        "type": "grand"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.8205,
+          35.7902
+        ]
+      },
+      "properties": {
+        "id": 4,
+        "nom": "Marshan",
+        "type": "à préciser"
+      }
+    }
+  ]
+}

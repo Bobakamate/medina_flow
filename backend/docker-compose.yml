@@ -1,0 +1,25 @@
+# Base de DÉVELOPPEMENT : PostgreSQL 16 + PostGIS 3.5 + pgRouting 3.8.0 (version précise, jamais « latest »).
+# Au premier démarrage, elle charge dev/schema.sql puis dev/donnees_fictives.sql (données inventées).
+# Pas de volume : « docker compose down » efface tout, « up » repart d'une base neuve.
+#
+#   docker compose up -d
+#   docker compose down
+#
+# Le port n'est exposé que sur cette machine (127.0.0.1). Mot de passe : réglable par DB_DEV_PASSWORD.
+services:
+  db:
+    image: pgrouting/pgrouting:16-3.5-3.8.0
+    environment:
+      POSTGRES_DB: rxt
+      POSTGRES_USER: rxt
+      POSTGRES_PASSWORD: ${DB_DEV_PASSWORD:-rxt_dev_seulement}
+    ports:
+      - "127.0.0.1:${DB_DEV_PORT:-55432}:5432"
+    volumes:
+      - ./dev/schema.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro
+      - ./dev/donnees_fictives.sql:/docker-entrypoint-initdb.d/02_donnees_fictives.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U rxt -d rxt"]
+      interval: 3s
+      timeout: 3s
+      retries: 20

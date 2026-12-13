@@ -1,0 +1,30 @@
+[
+  {
+    "id": "P1",
+    "nom": "Carrefour Grand Socco",
+    "position": {
+      "lat": 35.787,
+      "lon": -5.813
+    },
+    "type_carrefour": "croisement",
+    "debit_vh": {
+      "matin": 284.0,
+      "soir": 366.7,
+      "weekend": 169.3
+    }
+  },
+  {
+    "id": "P2",
+    "nom": "Carrefour Marshan",
+    "position": {
+      "lat": 35.785,
+      "lon": -5.813
+    },
+    "type_carrefour": "giratoire",
+    "debit_vh": {
+      "matin": 410.7,
+      "soir": 529.3,
+      "weekend": 246.7
+    }
+  }
+]

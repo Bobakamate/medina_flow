@@ -1,0 +1,9 @@
+fastapi==0.168.0
+uvicorn==0.56.0
+pydantic-settings==2.16.4
+PyJWT==2.15.1
+argon2-cffi==25.1.0
+python-multipart==0.0.34
+psycopg[binary]==3.3.10
+psycopg-pool==3.3.4
+python-dotenv==1.2.4

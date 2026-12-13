@@ -1,0 +1,192 @@
+{
+  "creneau": "matin",
+  "arcs": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -5.815,
+              35.787
+            ],
+            [
+              -5.813,
+              35.787
+            ]
+          ]
+        },
+        "properties": {
+          "id": 101,
+          "niveau": "chargé",
+          "source": "comptage",
+          "charge_pct": 25.0,
+          "debit_vh": 189.3
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -5.813,
+              35.787
+            ],
+            [
+              -5.811,
+              35.787
+            ]
+          ]
+        },
+        "properties": {
+          "id": 102,
+          "niveau": "très chargé",
+          "source": "comptage",
+          "charge_pct": 48.0,
+          "debit_vh": 205.3
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -5.815,
+              35.785
+            ],
+            [
+              -5.813,
+              35.785
+            ]
+          ]
+        },
+        "properties": {
+          "id": 103,
+          "niveau": "très chargé",
+          "source": "comptage",
+          "charge_pct": 62.0,
+          "debit_vh": 210.7
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -5.813,
+              35.785
+            ],
+            [
+              -5.811,
+              35.785
+            ]
+          ]
+        },
+        "properties": {
+          "id": 104,
+          "niveau": "chargé",
+          "source": "comptage",
+          "charge_pct": 81.0,
+          "debit_vh": 200.0
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -5.815,
+              35.787
+            ],
+            [
+              -5.815,
+              35.785
+            ]
+          ]
+        },
+        "properties": {
+          "id": 105,
+          "niveau": "fluide",
+          "source": "charge_theorique",
+          "charge_pct": 30.0,
+          "debit_vh": null
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -5.813,
+              35.787
+            ],
+            [
+              -5.813,
+              35.785
+            ]
+          ]
+        },
+        "properties": {
+          "id": 106,
+          "niveau": "chargé",
+          "source": "comptage",
+          "charge_pct": 74.0,
+          "debit_vh": 194.7
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -5.811,
+              35.787
+            ],
+            [
+              -5.811,
+              35.785
+            ]
+          ]
+        },
+        "properties": {
+          "id": 107,
+          "niveau": "fluide",
+          "source": "charge_theorique",
+          "charge_pct": 35.0,
+          "debit_vh": null
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -5.813,
+              35.785
+            ],
+            [
+              -5.813,
+              35.783
+            ]
+          ]
+        },
+        "properties": {
+          "id": 108,
+          "niveau": "très chargé",
+          "source": "comptage",
+          "charge_pct": 55.0,
+          "debit_vh": 205.3
+        }
+      }
+    ]
+  }
+}

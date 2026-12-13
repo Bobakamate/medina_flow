@@ -1,0 +1,67 @@
+{
+  "arcs_fermes": [
+    106
+  ],
+  "nb_trajets_analyses": 2,
+  "trajets_devies": [
+    {
+      "origine": "P1",
+      "destination": "P2",
+      "distance_normale_m": 222,
+      "distance_deviee_m": 583,
+      "detour_m": 361,
+      "trace": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5.813,
+            35.787
+          ],
+          [
+            -5.811,
+            35.787
+          ],
+          [
+            -5.811,
+            35.785
+          ],
+          [
+            -5.813,
+            35.785
+          ]
+        ]
+      }
+    },
+    {
+      "origine": "P2",
+      "destination": "P1",
+      "distance_normale_m": 222,
+      "distance_deviee_m": 583,
+      "detour_m": 361,
+      "trace": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5.813,
+            35.785
+          ],
+          [
+            -5.811,
+            35.785
+          ],
+          [
+            -5.811,
+            35.787
+          ],
+          [
+            -5.813,
+            35.787
+          ]
+        ]
+      }
+    }
+  ],
+  "nb_trajets_impossibles": 0,
+  "detour_moyen_m": 361.0,
+  "noeuds_isoles": []
+}

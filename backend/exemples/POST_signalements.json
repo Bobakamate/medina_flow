@@ -1,0 +1,12 @@
+{
+  "id": 1,
+  "type": "accident",
+  "commentaire": "Voiture en panne sur la chaussée",
+  "photo_url": "/photos/902d4cf4e3c237370b98786aa41395a9.png",
+  "statut": "en_attente",
+  "cree_le": "2026-12-13T19:09:54.169855Z",
+  "position": {
+    "lat": 35.7843,
+    "lon": -5.8131
+  }
+}

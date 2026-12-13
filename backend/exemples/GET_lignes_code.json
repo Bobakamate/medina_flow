@@ -1,0 +1,80 @@
+{
+  "code": "L14",
+  "nom": "Marshan – Gare",
+  "depart": "Marshan",
+  "arrivee": "Gare Tanger-Ville",
+  "trace": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [
+          -5.821,
+          35.7905
+        ],
+        [
+          -5.8115,
+          35.7885
+        ],
+        [
+          -5.8136,
+          35.7862
+        ],
+        [
+          -5.801,
+          35.788
+        ],
+        [
+          -5.796,
+          35.7745
+        ]
+      ]
+    ]
+  },
+  "arrets": [
+    {
+      "id": 5,
+      "nom": "Marshan",
+      "position": {
+        "lat": 35.7905,
+        "lon": -5.821
+      },
+      "ordre": 1
+    },
+    {
+      "id": 2,
+      "nom": "Place de la Kasbah",
+      "position": {
+        "lat": 35.7885,
+        "lon": -5.8115
+      },
+      "ordre": 2
+    },
+    {
+      "id": 1,
+      "nom": "Grand Socco",
+      "position": {
+        "lat": 35.7862,
+        "lon": -5.8136
+      },
+      "ordre": 3
+    },
+    {
+      "id": 3,
+      "nom": "Port",
+      "position": {
+        "lat": 35.788,
+        "lon": -5.801
+      },
+      "ordre": 4
+    },
+    {
+      "id": 4,
+      "nom": "Gare Tanger-Ville",
+      "position": {
+        "lat": 35.7745,
+        "lon": -5.796
+      },
+      "ordre": 5
+    }
+  ]
+}
